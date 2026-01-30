@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial; background:#f4f4f4; padding:20px }
+    .card { background:#fff; padding:15px; margin-bottom:10px; border-radius:8px }
+    .hidden { display:none }
+    input, button { width:100%; padding:8px; margin:6px 0 }
+    button { cursor:pointer }
+    img { max-width:100px; display:block; margin-top:5px }
+  </style>
+</head>
+<body>
+
+<h2>🛒 Admin Dashboard</h2>
+<li><a class="btn" style="background-color: rgb(231, 228, 47);" href="index.html">Home</a></li>
+    <li><a class="btn" style="background-color: blueviolet;" href="listing.html">ITEMS</a></li>
+<!-- LOGIN -->
+<div id="loginBox" class="card">
+  <h3>Admin Login / Signup</h3>
+
+  <input id="adminName" placeholder="Admin name">
+  <input id="password" type="password" placeholder="Password">
+
+  <p><strong>Security Question:</strong> What is your name?</p>
+  <input id="securityA" placeholder="Answer">
+
+  <button onclick="signup()">Sign Up</button>
+  <button onclick="login()">Login</button>
+  <button onclick="resetPassword()">🔁 Reset Password</button>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="hidden">
+
+  <div class="card">
+    <h3>Add Item</h3>
+    <input id="itemName" placeholder="Item name">
+    <input id="price" placeholder="Price">
+    <input id="area" placeholder="Area">
+    <input id="whatsapp" placeholder="WhatsApp">
+    <input type="file" id="image">
+    <img id="preview">
+    <button onclick="addItem()">➕ Add Item</button>
+  </div>
+
+  <div class="card">
+    <h3>Items</h3>
+    <div id="items"></div>
+  </div>
+
+  <button onclick="logout()">🚪 Logout</button>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

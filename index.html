@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kibabii Campus Market</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    /* SPLASH SCREEN */
+    #splash {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, #0f5132, #198754);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+
+    #splash img {
+      width: 120px;
+      margin-bottom: 15px;
+    }
+
+    #splash h1 {
+      margin: 5px 0;
+    }
+
+    #count {
+      font-size: 3rem;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      background: #222;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      color: white;
+      font-size: 20px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 10px;
+      padding: 0;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      padding: 6px 12px;
+      color: white;
+      border-radius: 5px;
+      background: #198754;
+    }
+
+    .hero {
+      padding: 60px 20px;
+      text-align: center;
+      background: #111;
+      color: white;
+    }
+
+    .hero h1 {
+      color: aqua;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+
+    marquee {
+      background: black;
+      padding: 5px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- SPLASH SCREEN -->
+<div id="splash">
+  <!-- LOGO (You can replace this image anytime) -->
+  <img src="https://cdn-icons-png.flaticon.com/512/263/263115.png" alt="Market Logo">
+  <h1>Kibabii Campus Market</h1>
+  <p>Buy & Sell Used Items</p>
+  <div id="count">5</div>
+  <header class="hero-slider">
+  <div class="slides">
+    <img src="https://images.unsplash.com/photo-1585386959984-a41552231693" class="slide active">
+    <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f" class="slide">
+    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f" class="slide">
+  </div>
+
+  <button class="arrow prev">⏮️</button>
+  <button class="arrow next">⏭️</button>
+  <div class="dots"></div>
+</header>
+
+</div>
+
+<!-- WELCOME TEXT -->
+<marquee style="color: rgb(20, 198, 82);">
+  WELCOME TO KIBABII CAMPUS MARKET
+</marquee>
+
+<div>
+  <h1 style="text-align: center; color: aqua;">BUY & SELL USED ITEMS</h1>
+  <h5 style="text-align:center;">IF YOU WANT TO POST PLEASE CONTACT ADMIN</h5>
+  <center>
+    <a class="nav-links " href="https://wa.me/+254740786025?text=Hey%20there!" target="_blank">
+      Chat on WhatsApp
+    </a>
+  </center>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">🛒 Kibabii Market</div>
+  <ul class="nav-links">
+    <li><a href="index.html" style="background:#e7e42f;color:black;">Home</a></li>
+    <li><a href="listing.html" style="background:blueviolet;">ITEMS</a></li>
+    <li><a href="admin.html" style="background:#0fbb5a;">Admin</a></li>
+  </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <h1>Kibabii Campus Market</h1>
+  <p>Buy & Sell Second-Hand Items Safely Within Campus</p>
+  <a href="listing.html" class="nav-links a">View Listings</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <b>Developed by Bethuel © 2026. All Rights Reserved.</b>
+</footer>
+
+<!-- SPLASH SCRIPT -->
+<script>
+  let time = 5;
+  const splash = document.getElementById("splash");
+  const count = document.getElementById("count");
+
+  const timer = setInterval(() => {
+    time--;
+    count.textContent = time;
+
+    if (time === 0) {
+      clearInterval(timer);
+      splash.style.display = "none";
+    }
+  }, 1000);
+</script>
+
+</body>
+</html>
